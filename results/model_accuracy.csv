@@ -1,0 +1,6 @@
+"model","typical_miss","within_25pct","mae_eur_m"
+"Transfermarkt value alone",0.5,0.356784,3.387979
+"Stats model",0.763385,0.244975,4.845869
+"Stats plus contract",0.677371,0.257538,4.832179
+"Stats plus Transfermarkt value",0.470018,0.336683,3.550788
+"Stats, contract and Transfermarkt value",0.453947,0.353015,3.75793
